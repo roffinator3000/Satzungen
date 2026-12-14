@@ -16,4 +16,6 @@
    
    
 Jonathan Theis   
-Fachschaftsratsvorsitzender
+Vorsitz Fachschaftsrat Informatik
+// make these two editable in the browser
+// add a block for signature to printfile
