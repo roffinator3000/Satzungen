@@ -9,4 +9,4 @@
 	5. Lager
 2) Die Mitglieder eines Ressorts wählen von den dem Ressort zugehörigen Fachschaftsratsmitgliedern einen Ressortvorsitzenden. Der Ressortvorsitzende informiert den Fachschaftsrat über die Lage des Ressorts.
 3) Die Betreuung von studentischen Anliegen wird durch alle Mitglieder des Fachschaftsrates wahrgenommen.
-4) Die gewählten Mitglieder des Fachschaftsrates können mittels einer 2/3 Mehrheit Mitgliedern ihre bisherigen Ressorts entziehen; ausgenommen dem Kassenwart und dem stellvertretenden Kassenwart. Die Gründe sind in dem Protokoll zu vermerken.
+4) Die gewählten Mitglieder des Fachschaftsrates können mittels einer 2/3 Mehrheit Mitgliedern ihre bisherigen Ressorts entziehen. Die Gründe sind in dem Protokoll zu vermerken. Im Falle des Finanzressorts ist §6 Absatz 8 zu erfüllen.
